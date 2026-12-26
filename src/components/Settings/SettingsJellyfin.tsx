@@ -48,7 +48,7 @@ const messages = defineMessages('components.Settings', {
   jellyfinSyncFailedGenericError:
     'Something went wrong while syncing libraries',
   jellyfinSyncFailedConnectionError:
-    'Unable to reach the {mediaServerName} server. Check that it is running and reachable from Seerr.',
+    'Unable to reach the {mediaServerName} server. Check that it is running and reachable from SethFlix.',
   toggleLibraryFailure: 'Failed to update library.',
   invalidurlerror: 'Unable to connect to {mediaServerName} server.',
   syncing: 'Syncing',

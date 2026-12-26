@@ -579,7 +579,7 @@ userSettingsRoutes.post<{ secret: string }>(
         })
       ) {
         return res.status(422).json({
-          message: 'The specified account is already linked to a Seerr user',
+          message: 'The specified account is already linked to a SethFlix user',
         });
       }
 

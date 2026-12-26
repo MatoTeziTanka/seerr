@@ -799,7 +799,7 @@ authRoutes.post(
         });
       } else {
         logger.info(
-          'Quick Connect sign-in from new Jellyfin user; creating new Seerr user',
+          'Quick Connect sign-in from new Jellyfin user; creating new SethFlix user',
           {
             label: 'API',
             ip: req.ip,
